@@ -30,9 +30,26 @@ A Canvas account is needed to enroll in each of the classes you wish be involved
 4. Open Google Drive using the generic Google account
 5. Add a Google Apps Script from "+ New, More"
 6. Copy the code from this software into files named "Code.gs" and "Utility.gs" (you will have to create a file named "Utility.gs")
-7. From within Google Drive, create a blank spreadsheet. Write down the url of this spreadsheet (from the address bar).
-8. If you are using the "checks" version of the software, create a spreadsheet listing all courses -- where in the spreadsheet does not matter.  Write down the url of this spreadsheet.
+7. From within Google Drive, create a blank spreadsheet. Write down the url of this spreadsheet (from the address bar).  This is your "storage sheet."
+8. Create a second blank spreadsheet. Write down the url of this spreadsheet (from the address bar).  This is your "danger sheet." 
+9. If you are using the "checks" version of the software, create a spreadsheet listing all courses -- where in the spreadsheet does not matter.  Write down the url of this spreadsheet.
 
 ## Setting up Script properties 
 
+The script must have the following script properties defined (set under File->Project Properties->Script Properties within the Apps Scripts editor): 
 
+Script Property | Example
+---------------------|------------- 
+THRESHOLD   | 75
+DOMAIN  | unomaha.edu 
+MESSAGE_SUBJECT | CBA Periodic Grade Report 
+CANVAS_API      | https://unomaha.instructure.com
+DEVELOPER_KEY   | Developer Key From Canvas
+MESSAGE_HEADER  | This message is to inform you of your standing in select CBA classes.  As of right now, your score in   
+MESSAGE_FOOTER  | This score is based on the current data in Canvas.  Please contact your instructor if you have any questions. 
+TERM            | 1 
+COURSE_LIST     | https://docs.google.com/spreadsheets/d/1r1byAiO_6KhUSyJcVXAvTqOP0Uqw9eyQi-AIIDU7WBY/edit#gid=0
+DANGER_SHEET    | https://docs.google.com/spreadsheets/d/1lM-bomPSIGyYm0Myt-T2KQXIYsAcZB3jUrUlci5H_Gk/edit#gid=0 
+EMAIL_STORAGE   | https://docs.google.com/spreadsheets/d/13tdBNFECF-6nMxAMhCFwbg2m1PB1iicYNpxRopJskZM/edit#gid=0 
+
+The "TERM" and "COURSE_LIST" properties are only necessary if you are using the "checks" version of the software.  
