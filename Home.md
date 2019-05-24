@@ -58,7 +58,7 @@ Fill in each of these values as appropriate.  The threshold specified indicates 
 
 ## Automating the Script 
 
-Google Apps Scripts can be run on a schedule using Google Developer Hub.  From within Google Apps Scripts, click the 'trigger' button (it looks like a clock in a chat bubble).  Click the "Add Trigger" button (bottom right corner).
+Google Apps Scripts can be run on a schedule using Google Developer Hub.  From within Google Apps Scripts, click the "trigger" button (it looks like a clock in a chat bubble).  Click the "Add Trigger" button (bottom right corner).
 
 From within the add trigger dialogue, select that you want to run the function "main," the development version is "Head," and the event source is "Time-drive."  The type of time based trigger can be specified as "Specific date and time."  You will then need to enter in the date and time in YYYY-MM-DD HH:MM format.  You can specify as many triggers as you want.
 
