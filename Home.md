@@ -6,7 +6,7 @@ This software extracts the current grades from a list of courses in Canvas.  Onc
 
 This message is fully customizable.  The spreadsheet generated has the following columns: Student, Course, E-Mail,	Current Score, and Current Grade.
 
-This script works functionally independent of scale -- it doesn't really matter if one class is involved or 100. All that is needed is a Canvas account and Google Apps Script (included with G Suite).  There is two versions of the script: one that checks the term id and courses against a Google Spreadsheet (["checks" version](https://github.com/tazzben/Extract-from-Canvas-Current-Scores-and-Notify-Students-and-Advisors/releases/tag/v1.0-Check)), and one that does not (["no-check" version](https://github.com/tazzben/Extract-from-Canvas-Current-Scores-and-Notify-Students-and-Advisors/releases/tag/v1.0-NoCheck)).  The advantage of the former is that you need not unenroll the generic Canvas account from all courses after the term ends.  The advantage of the later is that it is easier to setup.
+This script works functionally independent of scale -- it doesn't really matter if one class is involved or 100. All that is needed is a Canvas account and Google Apps Script (included with G Suite).  There is three versions of the script: one that checks the term id and courses against a Google Spreadsheet (["checks" version](https://github.com/tazzben/Extract-from-Canvas-Current-Scores-and-Notify-Students-and-Advisors/releases/tag/v1.0-Check)), one that does not (["no-check" version](https://github.com/tazzben/Extract-from-Canvas-Current-Scores-and-Notify-Students-and-Advisors/releases/tag/v1.0-NoCheck)) and one that sends additional information based on the course (["course-specific" version](https://github.com/tazzben/Automated-Early-Warning-System-to-Notify-Students-and-Advisors/releases/tag/v1.0-CourseSpecific)).  The advantage of the first is that you need not unenroll the generic Canvas account from all courses after the term ends.  The advantage of the second is that it is easier to setup.  The "course-specific" version is identical to the "checks" version other than the addition of the ability to send course-specific information.
 
 ## How does this work
 
@@ -32,7 +32,8 @@ A Canvas account is needed to enroll in each of the classes you wish to be invol
 6. Copy the code from this software into files named "Code.gs" and "Utility.gs" (you will have to create a file named "Utility.gs")
 7. From within Google Drive, create a blank spreadsheet. Write down the url of this spreadsheet (from the address bar).  This is your "storage sheet."
 8. Create a second blank spreadsheet. Write down the url of this spreadsheet.  This is your "danger sheet." 
-9. If you are using the "checks" version of the software, create a spreadsheet listing all courses -- where in the spreadsheet does not matter.  Write down the url of this spreadsheet.
+9. If you are using the "checks" or "course-specific" version of the software, create a spreadsheet listing all courses in the first column.  Write down the url of this spreadsheet.
+10.  If you are using the "course-specific" version, add the course specific information to column two.  For instance, you might add the tutoring lab hours for that specific course.
 
 ## Setting up Script properties 
 
@@ -52,7 +53,7 @@ COURSE_LIST     | https://docs.google.com/spreadsheets/d/1r1byAiO_6KhUSyJcVXAvTq
 DANGER_SHEET    | https://docs.google.com/spreadsheets/d/1lM-bomPSIGyYm0Myt-T2KQXIYsAcZB3jUrUlci5H_Gk/edit#gid=0 
 EMAIL_STORAGE   | https://docs.google.com/spreadsheets/d/13tdBNFECF-6nMxAMhCFwbg2m1PB1iicYNpxRopJskZM/edit#gid=0 
 
-The "TERM" and "COURSE_LIST" properties are only necessary if you are using the "checks" version of the software.
+The "TERM" and "COURSE_LIST" properties are only necessary if you are using the "checks" or "course-specific" version of the software.
 
 Fill in each of these values as appropriate.  The threshold specified indicates which student records will be written to the 'danger sheet.'  Any student grade below this threshold will be recorded.  It is of note that the file is a standard Google Spreadsheet.  Therefore, it can be shared with those who need to act on the information (e.g. advisors). Each time the script is run, it creates a new spreadsheet within the same document.
 
