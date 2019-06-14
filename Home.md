@@ -24,16 +24,17 @@ A Canvas account is needed to enroll in each of the classes you wish to be invol
 
 # Steps to set this up
 
-1. Using an admin Canvas account enroll the generic Canvas account in all courses for which you want the script to be active.  Depending on your Canvas permission setup, you might need to enroll the account as an "Observer" with special permissions or a "Teacher."
-2. Log into Canvas using the generic Canvas account
-3. From Account->Settings, click "New Access Token" to generate an API key for the generic account. Name the key whatever you want, but make sure to write down the key.
-4. Open Google Drive using the generic Google account
-5. Add a Google Apps Script from "+ New -> More"
-6. Copy the code from this software into files named "Code.gs" and "Utility.gs" (you will have to create a file named "Utility.gs")
-7. From within Google Drive, create a blank spreadsheet. Write down the url of this spreadsheet (from the address bar).  This is your "storage sheet."
-8. Create a second blank spreadsheet. Write down the url of this spreadsheet.  This is your "danger sheet." 
-9. If you are using the "checks" or "course-specific" version of the software, create a spreadsheet listing all courses in the first column.  Write down the url of this spreadsheet.
-10.  If you are using the "course-specific" version, add the course specific information to column two.  For instance, you might add the tutoring lab hours for that specific course.
+1. Log into Canvas using the generic Canvas account
+2. From Account->Settings, click "New Access Token" to generate an API key for the generic account. Name the key whatever you want, but make sure to write down the key.
+3. Open Google Drive using the generic Google account
+4. Add a Google Apps Script from "+ New -> More"
+5. Copy the code from this software into files named "Code.gs" and "Utility.gs" (you will have to create a file named "Utility.gs")
+6. From within Google Drive, create a blank spreadsheet. Write down the url of this spreadsheet (from the address bar).  This is your "storage sheet."
+7. Create a second blank spreadsheet. Write down the url of this spreadsheet.  This is your "danger sheet." 
+8. If you are using the "checks" or "course-specific" version of the software, create a spreadsheet listing all courses in the first column.  Write down the url of this spreadsheet.
+9.  If you are using the "course-specific" version, add the course specific information to column two.  For instance, you might add the tutoring lab hours for that specific course.
+10. Run the script manually once (select the function "main" from the menu bar selection function drop down and click the run arrow).  This will trigger a permissions request allowing you to grant the script access to resources in your Google account.
+11. Using an admin Canvas account enroll the generic Canvas account in all courses for which you want the script to be active.  Depending on your Canvas permission setup, you might need to enroll the account as an "Observer" with special permissions or a "Teacher."
 
 ## Setting up Script properties 
 
