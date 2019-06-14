@@ -33,7 +33,7 @@ A Canvas account is needed to enroll in each of the classes you wish to be invol
 7. Create a second blank spreadsheet. Write down the url of this spreadsheet.  This is your "danger sheet." 
 8. If you are using the "checks" or "course-specific" version of the software, create a spreadsheet listing all courses in the first column.  Write down the url of this spreadsheet.
 9.  If you are using the "course-specific" version, add the course specific information to column two.  For instance, you might add the tutoring lab hours for that specific course.
-10. Run the script manually once (select the function "main" from the menu bar selection function drop down and click the run arrow).  This will trigger a permissions request allowing you to grant the script access to resources in your Google account.
+10. Run the script manually once (select the function "main" from the menu bar selection function drop down and click the run arrow).  This will trigger a permissions request allowing you to grant the script access to resources in your Google account.  This will trigger an error if you have not already set script properties (next section). But, the goal here is simply to grant permissions to the script; the script need not run successfully. 
 11. Using an admin Canvas account enroll the generic Canvas account in all courses for which you want the script to be active.  Depending on your Canvas permission setup, you might need to enroll the account as an "Observer" with special permissions or a "Teacher."
 
 ## Setting up Script properties 
